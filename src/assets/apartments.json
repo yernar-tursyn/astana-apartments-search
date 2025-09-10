@@ -1,0 +1,79 @@
+[
+  {
+    "id": 1,
+    "area": 65,
+    "rooms": 2,
+    "address": "ул. Кабанбай батыра, 10, Астана",
+    "image": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=300&h=200&fit=crop"
+  },
+  {
+    "id": 2,
+    "area": 90,
+    "rooms": 3,
+    "address": "пр. Мангилик ел, 5, Астана",
+    "image": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=300&h=200&fit=crop"
+  },
+  {
+    "id": 3,
+    "area": 45,
+    "rooms": 1,
+    "address": "ул. Сейфуллина, 20, Астана",
+    "image": "https://images.unsplash.com/photo-1513694203232-719a280e022f?w=300&h=200&fit=crop"
+  },
+  {
+    "id": 4,
+    "area": 120,
+    "rooms": 4,
+    "address": "ул. Достык, 8, Астана",
+    "image": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=300&h=200&fit=crop"
+  },
+  {
+    "id": 5,
+    "area": 70,
+    "rooms": 2,
+    "address": "пр. Туран, 15, Астана",
+    "image": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=300&h=200&fit=crop"
+  },
+  {
+    "id": 6,
+    "area": 85,
+    "rooms": 3,
+    "address": "ул. Абая, 12, Астана",
+    "image": "https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=300&h=200&fit=crop"
+  },
+  {
+    "id": 7,
+    "area": 55,
+    "rooms": 1,
+    "address": "пр. Республики, 25, Астана",
+    "image": "https://images.unsplash.com/photo-1505691938895-1758d7feb511?w=300&h=200&fit=crop"
+  },
+  {
+    "id": 8,
+    "area": 110,
+    "rooms": 4,
+    "address": "ул. Кенесары, 7, Астана",
+    "image": "https://images.unsplash.com/photo-1501183638710-841dd1904471?w=300&h=200&fit=crop"
+  },
+  {
+    "id": 9,
+    "area": 75,
+    "rooms": 2,
+    "address": "ул. Бейбитшилик, 18, Астана",
+    "image": "https://images.unsplash.com/photo-1495433324511-bf8e92934d90?w=300&h=200&fit=crop"
+  },
+  {
+    "id": 11,
+    "area": 60,
+    "rooms": 2,
+    "address": "ул. Желтоксан, 14, Астана",
+    "image": "https://images.unsplash.com/photo-1493246507139-91e8fad9978e?w=300&h=200&fit=crop"
+  },
+  {
+    "id": 15,
+    "area": 100,
+    "rooms": 4,
+    "address": "ул. Тимирязева, 11, Астана",
+    "image": "https://images.unsplash.com/photo-1513584684374-8bab748fbf90?w=300&h=200&fit=crop"
+  }
+]
